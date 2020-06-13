@@ -43,6 +43,7 @@
   - Python
   - JavaScript
   - REST
+  - R
 - Plugins
   - Architecture
   - GUI
