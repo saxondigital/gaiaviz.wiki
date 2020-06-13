@@ -3,9 +3,9 @@
 ## User Docs
 
 - [QuickStart](QuickStart)
- - [Installation](Installation)
- - [CheatSheet](CheatSheet)
- - [Tutorials](Installation)
+  - [Installation](Installation)
+  - [CheatSheet](CheatSheet)
+  - [Tutorials](Installation)
 - [User Interface](GUI)
   - [Desktop App (MSW, OSX, Linux)](Desktop)
   - [Mobile App (Android, iOS)](Mobile)
@@ -21,7 +21,7 @@
   - [HW Devices](Plugin-HW)
   - [3rd-Party Data Import/Export](Plugin-Data)
   - [GUI: custom interfaces](Plugin-GUI)
-  - [Drawing: GLSL, Tiling, etc.](Plugin-Draw)
+  - [Drawing: GLSL, geometry, etc.](Plugin-Draw)
   - [Physics: topo's, particles, etc.](Plugin-Physics)
 - [Network](Network)
   - [Open Sound Control (OSC)](OSC)
@@ -32,9 +32,9 @@
   - [BlackMagic Design](BMD)
   - [nVidia SYNC (GPUdirect)](nVidia)
 - [Mixed Reality AR/VR](Mixed-Reality)
-  - (zSpace AR)[zSpace]
-  - (3Dconnexion - Space Mouse)[Space-Mouse]
-  - (OpenXR)[OpenXR]
+  - [zSpace AR](zSpace)
+  - [3Dconnexion - Space Mouse](Space-Mouse)
+  - [OpenXR](OpenXR)
 
 ## [Developer Docs](Dev-Docs)
 - API
