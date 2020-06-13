@@ -1,0 +1,29 @@
+## GaiaViz Immersive System
+
+- Installation
+- User Interface
+  - Desktop App (MSW, OSX, Linux)
+  - Mobile App (Android, iOS)
+  - Browser (WebGL based client)
+- Scene Graph
+  - [Native Tables] Structure
+  - [Table Formats]: CSV, JSON, MySQL, PostgreSQL
+- Media
+  - [Images]
+  - [3D Models]
+  - [Audio & Video]
+- Network
+  - Open Sound Control (OSC)
+  - REST (JSON data via CURL)
+- Video IO
+  - AJA
+  - BlackMagic Design
+  - nVidia SYNC (GPUdirect)
+- Mixed Reality AR/VR
+  - zSpace
+  - Space Mouse
+  - OpenXR
+- API
+  - C
+  - Python
+  - JavaScript
